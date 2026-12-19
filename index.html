@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+ <link rel="stylesheet" href="styles.css">   
+  </head>
+
+  <body>
+<main class="weather-app">
+  <div class="app-header">
+    <p class="eyebrow">WEATHER FORECAST</p>
+    <h1>Weather<span>.</span></h1>
+    <p class="subtitle">Check the weather in your favourite city.</p>
+  </div>
+
+  <div class="search-area">
+    <select id="city-select">
+      <option value="">Choose a city</option>
+      <option value="new york">New York</option>
+      <option value="los angeles">Los Angeles</option>
+      <option value="chicago">Chicago</option>
+      <option value="paris">Paris</option>
+      <option value="tokyo">Tokyo</option>
+      <option value="lagos">Lagos</option>
+      <option value="abuja">Abuja</option>
+      <option value="london">London</option>
+    </select>
+    <button id="get-weather-btn">Get Weather</button>
+  </div>
+
+  <section class="weather-card">
+    <div class="weather-location">
+      <p>CURRENT WEATHER</p>
+      <h2 id="location">Your City</h2>
+    </div>
+
+    <div class="temperature-area">
+      <img id="weather-icon" alt="Weather icon">
+      <h2><span id="main-temperature">--</span><span class="degree">°C</span></h2>
+      <p id="weather-main">Waiting for weather data</p>
+    </div>
+
+    <div class="weather-details">
+      <div class="detail">
+        <span class="detail-label">Feels like</span>
+        <strong><span id="feels-like">--</span>°C</strong>
+      </div>
+      <div class="detail">
+        <span class="detail-label">Humidity</span>
+        <strong><span id="humidity">--</span>%</strong>
+      </div>
+      <div class="detail">
+        <span class="detail-label">Wind speed (m/s)</span>
+        <strong><span id="wind">--</span></strong>
+      </div>
+      <div class="detail">
+        <span class="detail-label">Wind gust</span>
+        <strong><span id="wind-gust">--</span></strong>
+      </div>
+    </div>
+  </section>
+
+  <p class="footer-text">Weather data at a glance.</p>
+</main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
