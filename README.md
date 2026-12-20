@@ -1,118 +1,64 @@
 # 🌦️ Weather App
 
-A responsive weather application built with HTML, CSS, and vanilla JavaScript. It uses the Open-Meteo API to retrieve real-time weather information for cities around the world.
-
-Search for a city and get its current temperature, feels-like temperature, humidity, wind speed, wind gusts, and weather conditions — all displayed in a clean, modern dashboard.
+A responsive weather application built with HTML, CSS, and JavaScript. It provides current weather conditions, hourly forecasts, and a 7-day forecast for locations around the world.
 
 ## ✨ Features
 
-- **Worldwide City Search:** Retrieve weather information for cities including Lagos, Abuja, London, New York, Tokyo, and more.
-- **Real-Time Weather Data:** Fetch current weather conditions using the Open-Meteo API.
-- **Dynamic Weather Icons:** Weather icons automatically change based on the current weather conditions.
-- **Temperature Information:** Displays current temperature and apparent (feels-like) temperature in Celsius.
-- **Weather Details:** Displays humidity, wind speed, and wind gusts.
-- **Responsive Design:** Clean interface designed to work across desktop and mobile devices.
-- **Error Handling:** Handles failed API requests and unavailable city information gracefully.
+- **City Search:** Search for weather information by entering a city name.
+- **Current Weather:** View temperature, feels-like temperature, humidity, wind speed, and wind gusts.
+- **Hourly Forecast:** Check the upcoming 12 hours of weather.
+- **7-Day Forecast:** View predicted weather conditions and temperature ranges for the next seven days.
+- **Geolocation:** Get weather information for your current location with one click.
+- **Dynamic Weather Icons:** Weather conditions are represented with corresponding icons and descriptions.
+- **Responsive Design:** Works across desktop, tablet, and mobile screens.
 
-## 🛠️ Technologies Used
+## 🛠️ Built With
 
 - HTML5
 - CSS3
-- JavaScript (ES6+)
-- Fetch API
-- Async/Await
-- Open-Meteo Weather API
-- Open-Meteo Geocoding API
+- JavaScript (Vanilla JS)
+- [Open-Meteo Forecast API](https://open-meteo.com/)
+- [Open-Meteo Geocoding API](https://open-meteo.com/en/docs/geocoding-api)
 
-## 🌐 APIs
+## 🌍 APIs Used
 
-This project uses two free APIs from Open-Meteo:
+This project uses Open-Meteo to retrieve weather information.
 
-**1. Geocoding API**
+- **Geocoding API:** Converts searched city names into geographic coordinates.
+- **Forecast API:** Retrieves current weather, hourly forecasts, and daily forecasts using latitude and longitude.
 
-Converts a city name into geographical coordinates (latitude and longitude).
+No API key is required for normal non-commercial use.
 
-https://geocoding-api.open-meteo.com/v1/search
+## 🚀 Getting Started
 
-**2. Weather Forecast API**
+1. Clone the repository:
 
-Uses the coordinates to retrieve current weather information.
+   ```bash
+   git clone https://github.com/Juicefr/weather-app.git
+   ```
 
-https://api.open-meteo.com/v1/forecast
+2. Open the project folder.
 
-No API key is required for normal non-commercial use. See the [Open-Meteo terms](https://open-meteo.com/en/terms).
+3. Run `index.html` in your browser, or use the Live Server extension in VS Code.
 
-## 📂 Project Structure
+> Note: Browser geolocation requires a secure context, such as HTTPS or localhost.
+
+## 📁 Project Structure
 
 ```text
 weather-app/
-│
 ├── index.html
 ├── styles.css
 ├── script.js
 └── README.md
 ```
 
-## 🚀 Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/Juicefr/weather-app.git
-```
-
-### 2. Navigate into the project folder
-
-```bash
-cd weather-app
-```
-
-### 3. Run the application
-
-Open `index.html` in your browser.
-
-Alternatively, use the Live Server extension in Visual Studio Code for a local development server.
-
-## 📸 How It Works
-
-1. Select a city from the dropdown.
-2. Click the **Get Weather** button.
-3. The Geocoding API retrieves the city's coordinates.
-4. The Weather API fetches its current weather conditions.
-5. JavaScript processes the response and updates the dashboard.
-
-## 🧠 What I Learned
-
-Building this project helped me practise:
-
-- Making API requests using `fetch()`.
-- Working with asynchronous JavaScript using `async/await`.
-- Handling errors with `try...catch`.
-- Working with JSON responses.
-- Using destructuring and template literals.
-- Dynamically updating HTML elements through the DOM.
-- Mapping weather condition codes to visual representations.
-- Working with multiple APIs in a single application.
-
-## 🔮 Future Improvements
-
-- [ ] Add a seven-day weather forecast.
-- [ ] Add hourly weather forecasts.
-- [ ] Allow users to search for any city instead of using a fixed dropdown.
-- [ ] Add automatic location detection.
-- [ ] Add temperature unit switching between Celsius and Fahrenheit.
-- [ ] Add weather animations and improved visual effects.
-- [ ] Display sunrise and sunset times.
-- [ ] Add recent searches and favourite locations.
-
 ## 👨‍💻 Author
 
 **Juice**
 
-Computer Engineering student and aspiring software developer, learning by building practical projects.
-
-GitHub: [@Juicefr](https://github.com/Juicefr)
+- GitHub: [@Juicefr](https://github.com/Juicefr)
 
 ---
 
-*Built with curiosity, JavaScript, and a little help from the weather.* ☁️
+Built as a hands-on project to strengthen my JavaScript skills and explore working with external APIs, asynchronous JavaScript, and DOM manipulation.
